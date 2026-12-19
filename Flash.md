@@ -1,25 +1,5 @@
 # Flash Player and Adobe AIR
 
-Heaps is able to target Adobe's Flash Player and therefore their Desktop/Mobile publishing tool AIR.
+Heaps no longer supports Flash Player or Adobe AIR: the Stage3D driver and the Flash samples were removed in Heaps 2.0 (see the [changelog](https://github.com/HeapsIO/heaps/blob/master/CHANGELOG.md)).
 
-To compile for Flash you can follow this simple example
-
-## Compile for Flash
-Make sure to specify the Flash version to be at least 11.8 (with `-swf-version 11.8`) which is required for Heaps.
-
-### Basic hxml
-
-```hxml
-# class paths
--cp src
-
-# entry point
--main Main
-
-# libraries
--lib heaps
-
-# output
--swf bin/game.swf
--swf-version 11.8
-```
+For the browser, see [[HTML5]]. For desktop, see [[HashLink]] and [[Target platforms]].
