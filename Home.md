@@ -6,7 +6,6 @@ Heaps is currently working on:
 - Mobile (iOS, Android, and tvOS)
 - Desktop with OpenGL (Win/Linux/OSX) or DirectX (Windows only)
 - Consoles (Nintendo Switch, Sony PS4, XBox One - requires being a registered developer)
-- Flash Stage3D
 
 The Heaps API comprises several top level packages, namely:
 

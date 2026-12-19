@@ -1,6 +1,6 @@
 # Debugging
 
-Heaps supports debugging for JavaScript, Flash and HashLink targets.  Debugging is support via [Visual Studio Code](https://code.visualstudio.com/), which is the preferred IDE for Heaps development.
+Heaps supports debugging for JavaScript and HashLink targets.  Debugging is support via [Visual Studio Code](https://code.visualstudio.com/), which is the preferred IDE for Heaps development.
 
 # JavaScript
 
@@ -30,7 +30,7 @@ The Visual Studio Code debugging panel dropdown menu will now include an option 
 
 # HashLink
 
-HashLink supports debugging in Visual Studio Code*.  To get strated with debugging  HashLink you need to install the 'HashLink Debugger Extension'.  Although Heaps supports Haxe 3.4.7, HashLink has Haxe 4.0 as a requirement for debugging.
+HashLink supports debugging in Visual Studio Code*.  To get strated with debugging  HashLink you need to install the 'HashLink Debugger Extension'.
 
 *Currently only Windows and Linux support debugging, OSX will be added at a later date.
 
@@ -43,30 +43,4 @@ To configure the HashLink debugger go to the debug panel of Visual Studio Code. 
 If you set a breakpoint in your code when it launches you should see something like the following.
 
 ![HashLink Debugger in Visual Studio Code](img/debugging/hldebug.jpg)
-
-# Flash
-
-You can debug your SWF files as well via the Flash Debugger extension for Visual Studio Code.
-
-![Flash Debugger Extension](img/debugging/fdb.jpg)
-
-Your SWF needs to be compiled correctly for the debugger to work.  Make sure that '-d fdb' is added to your HXML file.  Please refer to the [Flash Debugger page](https://github.com/vshaxe/flash-debugger) on how to configure it correctly.
-
-```
-#Your SWF compile needs to include the following for the debugger to work
--D fdb
-
-# output
--swf bin/game.swf
--swf-version 11.8
-```
-
-To configure the Flash Debugger go to the debug panel of Visual Studio Code. From the drop down menu choose 'Add Configuration' then select 'Flash' from the following menu. This will generate a launch.json file. You should be able to then select 'Flash' from the debug configuration menu.  You should then see 'Flash' as an option from the debugger menu.
-
-If you set a breakpoint in your code when it launches you should see something like the following.
-
-![Flash Debugger in Visual Studio Code](img/debugging/flashdebug.jpg)
-
-
-
 
