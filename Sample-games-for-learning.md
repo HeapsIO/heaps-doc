@@ -26,5 +26,4 @@ These are simple games with a basic win or lose condition or an ending to the ga
 
 - [A "spaceship vs. asteroids" game](https://github.com/marcelEuchnerMartinez/heapsquickstarters/tree/main/h2d_tut_astro)
   - [boosted version](https://github.com/marcelEuchnerMartinez/heapsquickstarters/tree/main/h2d_tut_astro_performanceboost)
-- [Sabedoesthings' Pewzerk](https://github.com/SabeDoesThings/Pewserk-src)
 
